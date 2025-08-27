@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Isabella Lins</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/yourkitid.js" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+
+    <header>
+    <div class="logo"></div>
+    <!-- Botão menu -->
+    <div class="menu-toggle" id="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <!-- Menu escondido -->
+    <nav id="menu">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre mim</a></li>
+        <li><a href="serviços.html">Serviços</a></li>
+        <li><a href="contato.html">Contatos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Formulário de Contato  -->
+ <section class="hero">
+  <div class="text-box">
+    <h4>MEUS CONTATOS!!</h4>
+    <h1>Meus Contatos</h1>
+
+    <p>Email: 
+      <a href="mailto:isabellaramoslins250@gmail.com" style="color:#ff004f;">
+        isabellaramoslins250@gmail.com
+      </a>
+    </p>
+
+    <p>Telefone: 
+      <a href="tel:+5519999207609" style="color:#ff004f;">
+        (19) 99920-7609
+      </a>
+    </p>
+
+    <p>Endereço: Av. São José dos Campos, 630 - Campinas, SP</p>
+
+    <!-- Ícone social -->
+    <div class="social">
+      <a href="https://wa.me/5519999207609" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+    </div>
+  </div>
+
+  <!-- Imagem -->
+  <div class="image-box">
+    <img src="img/contatos.jpg" alt="Ferramentas de manicure">
+  </div>
+</section>
+
+  <script>
+    // Script para abrir/fechar menu hamburguer
+    (function() {
+      const toggle = document.getElementById('menu-toggle');
+      const menu = document.getElementById('menu');
+      if (toggle && menu) {
+        toggle.addEventListener('click', () => {
+          toggle.classList.toggle('active');
+          menu.classList.toggle('active');
+        });
+      }
+    })();
+  </script>
+
+</body>
+</html>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
